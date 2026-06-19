@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /assets/uploads/dokumen/
+
+Sitemap: https://www.namadomain.com/sitemap.php

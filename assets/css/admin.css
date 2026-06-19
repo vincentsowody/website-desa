@@ -1,0 +1,54 @@
+/* ============================================
+   ADMIN PANEL - ADDITIONAL CSS
+   File: assets/css/admin.css
+   ============================================ */
+
+/* Rich text editor helper */
+#konten {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* Drag and drop upload zone */
+.upload-zone {
+    border: 2px dashed var(--gray-200);
+    border-radius: var(--radius);
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--gray-50);
+}
+.upload-zone:hover, .upload-zone.drag-over {
+    border-color: var(--primary);
+    background: rgba(26, 74, 122, 0.04);
+}
+.upload-zone i { font-size: 2.5rem; color: var(--gray-400); margin-bottom: 12px; display: block; }
+.upload-zone p { font-size: 0.85rem; color: var(--text-muted); }
+
+/* Image preview container */
+.img-preview-container {
+    position: relative;
+    display: inline-block;
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+.img-preview-container .remove-btn {
+    position: absolute;
+    top: 6px; right: 6px;
+    width: 26px; height: 26px;
+    background: rgba(220,38,38,0.9);
+    color: white; border: none; border-radius: 50%;
+    cursor: pointer; font-size: 0.7rem;
+    display: flex; align-items: center; justify-content: center;
+}
+
+/* Mobile responsive admin */
+@media (max-width: 768px) {
+    .sidebar { transform: translateX(-100%); }
+    .sidebar.open { transform: translateX(0); }
+    .main-content { margin-left: 0; }
+    .stat-cards { grid-template-columns: 1fr 1fr; }
+    .form-row-2 { grid-template-columns: 1fr; }
+}

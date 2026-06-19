@@ -1,0 +1,31 @@
+/*
+ * INSTRUKSI DOWNLOAD FONT AWESOME LOKAL
+ * ======================================
+ * File ini adalah placeholder. Isi dengan Font Awesome asli:
+ *
+ * 1. Download: https://fontawesome.com/download
+ *    (pilih "Free For Web")
+ *
+ * 2. Dari hasil download, copy:
+ *    - css/all.min.css  → assets/fonts/fa/css/all.min.css  (timpa file ini)
+ *    - webfonts/*       → assets/fonts/fa/webfonts/
+ *
+ * Setelah itu semua ikon berjalan 100% offline.
+ *
+ * ── ALTERNATIF CEPAT (tanpa download manual) ──────────
+ * Jalankan perintah ini di terminal project Anda:
+ *
+ *   npm install @fortawesome/fontawesome-free
+ *   cp -r node_modules/@fortawesome/fontawesome-free/css/all.min.css assets/fonts/fa/css/
+ *   cp -r node_modules/@fortawesome/fontawesome-free/webfonts/ assets/fonts/fa/webfonts/
+ *
+ * Atau dengan wget:
+ *   wget -P assets/fonts/fa/css/ \
+ *     https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css
+ *
+ * ── SEMENTARA (tanpa ikon, tapi website tetap cepat) ──
+ * Biarkan file ini, website akan fallback ke CDN jika ada
+ * internet, atau tampil tanpa ikon jika offline.
+ */
+
+/* Fallback minimal agar tidak error */

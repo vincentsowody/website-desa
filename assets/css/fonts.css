@@ -1,0 +1,37 @@
+/*
+ * fonts.css — System Font Stack
+ * Tidak memerlukan internet sama sekali.
+ * Tampilan tetap profesional di semua OS.
+ */
+
+/* Plus Jakarta Sans → pakai system-ui (sama-sama sans-serif modern) */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: local('Segoe UI'),
+       local('SF Pro Display'),
+       local('Ubuntu'),
+       local('Roboto'),
+       local('system-ui');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Merriweather → pakai Georgia / serif sistem */
+@font-face {
+  font-family: 'Merriweather';
+  src: local('Georgia'),
+       local('Times New Roman'),
+       local('serif');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/*
+ * Override CSS variables agar langsung pakai system font
+ * tanpa menunggu apapun dari internet.
+ */
+:root {
+  --font-body:    'Plus Jakarta Sans', 'Segoe UI', 'SF Pro Display',
+                  Ubuntu, Roboto, system-ui, -apple-system, sans-serif;
+  --font-heading: 'Merriweather', Georgia, 'Times New Roman', serif;
+}

@@ -1,0 +1,73 @@
+# ============================================
+# .htaccess - Website Desa
+# ============================================
+
+Options -Indexes
+ServerSignature Off
+
+RewriteEngine On
+
+# --- Blokir akses langsung ke folder sensitif ---
+RewriteRule ^includes/         - [F,L]
+RewriteRule ^database/         - [F,L]
+
+# --- Force HTTPS (aktifkan setelah SSL terpasang) ---
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# --- Redirect www ke non-www (sesuaikan domain) ---
+# RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+# RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+# --- Proteksi file sensitif ---
+<FilesMatch "\.(env|sql|log|bak|git|sh|ini)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# --- Blokir akses ke file konfigurasi ---
+<FilesMatch "^(config|\.env|composer\.(json|lock)|package\.json)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# --- PHP settings ---
+php_value upload_max_filesize 5M
+php_value post_max_size 8M
+php_value max_execution_time 60
+php_value max_input_time 60
+php_flag display_errors Off
+
+# --- Security headers ---
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# --- Charset default ---
+AddDefaultCharset UTF-8
+
+# --- Cache static assets ---
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpg        "access plus 1 month"
+    ExpiresByType image/jpeg       "access plus 1 month"
+    ExpiresByType image/png        "access plus 1 month"
+    ExpiresByType image/gif        "access plus 1 month"
+    ExpiresByType image/webp       "access plus 1 month"
+    ExpiresByType image/svg+xml    "access plus 1 month"
+    ExpiresByType text/css         "access plus 1 week"
+    ExpiresByType application/javascript "access plus 1 week"
+    ExpiresByType image/x-icon     "access plus 1 year"
+</IfModule>
+
+# --- Gzip compression ---
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript text/plain application/json
+</IfModule>
+
+# FIX 1 & 12: Error pages - path otomatis relatif, tidak hardcoded
+ErrorDocument 404 /404.php
+ErrorDocument 403 /403.php

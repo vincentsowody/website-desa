@@ -1,0 +1,216 @@
+/*
+ * icons.css — Font Awesome 6 Compatible Stub
+ * 
+ * Mendefinisikan semua class .fas .fab .far yang dipakai
+ * di website ini menggunakan font Segoe UI Symbol / 
+ * sistem emoji, TANPA file .woff2 eksternal.
+ * 
+ * Ikon tampil sebagai karakter Unicode / emoji.
+ * 100% offline, load instan.
+ */
+
+/* Base */
+.fa, .fas, .far, .fab, .fal, .fad, .fa-solid, .fa-regular, .fa-brands {
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji',
+               'Segoe UI Symbol', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ukuran */
+.fa-xs   { font-size: .75em; }
+.fa-sm   { font-size: .875em; }
+.fa-lg   { font-size: 1.25em; }
+.fa-xl   { font-size: 1.5em; }
+.fa-2x   { font-size: 2em; }
+.fa-3x   { font-size: 3em; }
+.fa-4x   { font-size: 4em; }
+.fa-spin { animation: fa-spin 2s linear infinite; }
+@keyframes fa-spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+.fa-fw   { width: 1.25em; text-align: center; }
+
+/* ── ICON MAP (semua yang dipakai di project) ──────────── */
+
+/* Navigasi & UI */
+.fa-bars::before           { content: '☰'; }
+.fa-times::before          { content: '✕'; }
+.fa-times-circle::before   { content: '✖'; }
+.fa-check::before          { content: '✓'; }
+.fa-check-circle::before   { content: '✅'; }
+.fa-exclamation-circle::before { content: '⚠'; }
+.fa-info-circle::before    { content: 'ℹ'; }
+.fa-search::before         { content: '🔍'; }
+.fa-search-plus::before    { content: '🔍'; }
+.fa-expand-alt::before     { content: '⤢'; }
+.fa-compress-alt::before   { content: '⤡'; }
+.fa-arrow-up::before       { content: '↑'; }
+.fa-arrow-down::before     { content: '↓'; }
+.fa-arrow-left::before     { content: '←'; }
+.fa-arrow-right::before    { content: '→'; }
+.fa-chevron-up::before     { content: '‹'; transform: rotate(90deg); display:inline-block; }
+.fa-chevron-down::before   { content: '›'; transform: rotate(90deg); display:inline-block; }
+.fa-chevron-left::before   { content: '‹'; }
+.fa-chevron-right::before  { content: '›'; }
+.fa-angle-right::before    { content: '›'; }
+.fa-external-link-alt::before { content: '↗'; }
+.fa-cog::before            { content: '⚙'; }
+.fa-cogs::before           { content: '⚙'; }
+.fa-ellipsis-v::before     { content: '⋮'; }
+.fa-ellipsis-h::before     { content: '⋯'; }
+.fa-plus::before           { content: '+'; }
+.fa-minus::before          { content: '−'; }
+.fa-edit::before           { content: '✏'; }
+.fa-pen::before            { content: '✏'; }
+.fa-pencil-alt::before     { content: '✏'; }
+.fa-save::before           { content: '💾'; }
+.fa-copy::before           { content: '📋'; }
+.fa-trash::before          { content: '🗑'; }
+.fa-trash-alt::before      { content: '🗑'; }
+.fa-eye::before            { content: '👁'; }
+.fa-eye-slash::before      { content: '🙈'; }
+.fa-filter::before         { content: '⚡'; }
+.fa-sort::before           { content: '⇅'; }
+.fa-th::before             { content: '⊞'; }
+.fa-list::before           { content: '≡'; }
+.fa-grip-vertical::before  { content: '⠿'; }
+
+/* Navigasi website */
+.fa-home::before           { content: '🏠'; }
+.fa-house::before          { content: '🏠'; }
+.fa-building::before       { content: '🏢'; }
+.fa-landmark::before       { content: '🏛'; }
+.fa-newspaper::before      { content: '📰'; }
+.fa-images::before         { content: '🖼'; }
+.fa-image::before          { content: '🖼'; }
+.fa-camera::before         { content: '📷'; }
+.fa-photo-video::before    { content: '📷'; }
+.fa-sitemap::before        { content: '🏗'; }
+.fa-users::before          { content: '👥'; }
+.fa-user::before           { content: '👤'; }
+.fa-user-tie::before       { content: '👔'; }
+.fa-user-shield::before    { content: '🛡'; }
+.fa-address-card::before   { content: '📇'; }
+.fa-id-card::before        { content: '🪪'; }
+.fa-file-pdf::before       { content: '📄'; }
+.fa-file-alt::before       { content: '📄'; }
+.fa-file-download::before  { content: '📥'; }
+.fa-file-word::before      { content: '📝'; }
+.fa-file-excel::before     { content: '📊'; }
+.fa-folder::before         { content: '📁'; }
+.fa-folder-open::before    { content: '📂'; }
+.fa-download::before       { content: '⬇'; }
+.fa-upload::before         { content: '⬆'; }
+.fa-cloud-upload-alt::before { content: '☁'; }
+
+/* Lokasi & Kontak */
+.fa-map-marker-alt::before { content: '📍'; }
+.fa-map-marker::before     { content: '📍'; }
+.fa-map::before            { content: '🗺'; }
+.fa-location-dot::before   { content: '📍'; }
+.fa-phone::before          { content: '📞'; }
+.fa-phone-alt::before      { content: '📞'; }
+.fa-envelope::before       { content: '✉'; }
+.fa-at::before             { content: '@'; }
+.fa-globe::before          { content: '🌐'; }
+.fa-fax::before            { content: '📠'; }
+.fa-wifi::before           { content: '📶'; }
+
+/* Status & Notifikasi */
+.fa-bell::before           { content: '🔔'; }
+.fa-star::before           { content: '★'; }
+.fa-heart::before          { content: '♥'; }
+.fa-bookmark::before       { content: '🔖'; }
+.fa-tag::before            { content: '🏷'; }
+.fa-tags::before           { content: '🏷'; }
+.fa-flag::before           { content: '🚩'; }
+.fa-lock::before           { content: '🔒'; }
+.fa-lock-open::before      { content: '🔓'; }
+.fa-shield-alt::before     { content: '🛡'; }
+.fa-shield-halved::before  { content: '🛡'; }
+.fa-key::before            { content: '🔑'; }
+.fa-ban::before            { content: '⛔'; }
+.fa-circle::before         { content: '●'; }
+
+/* Waktu & Kalender */
+.fa-calendar::before       { content: '📅'; }
+.fa-calendar-alt::before   { content: '📅'; }
+.fa-calendar-day::before   { content: '📅'; }
+.fa-clock::before          { content: '🕐'; }
+.fa-history::before        { content: '🕐'; }
+
+/* Dashboard & Admin */
+.fa-tachometer-alt::before { content: '📊'; }
+.fa-chart-bar::before      { content: '📊'; }
+.fa-chart-line::before     { content: '📈'; }
+.fa-chart-pie::before      { content: '🥧'; }
+.fa-table::before          { content: '⊞'; }
+.fa-database::before       { content: '🗄'; }
+.fa-server::before         { content: '🖥'; }
+.fa-tasks::before          { content: '✅'; }
+.fa-clipboard-list::before { content: '📋'; }
+.fa-clipboard-check::before { content: '📋'; }
+.fa-th-large::before       { content: '⊞'; }
+.fa-columns::before        { content: '⊞'; }
+.fa-sign-out-alt::before   { content: '🚪'; }
+.fa-sign-in-alt::before    { content: '🚪'; }
+.fa-power-off::before      { content: '⏻'; }
+.fa-sync-alt::before       { content: '↺'; }
+.fa-redo::before           { content: '↻'; }
+.fa-undo::before           { content: '↺'; }
+
+/* Desa & Pemerintahan */
+.fa-tree::before           { content: '🌳'; }
+.fa-leaf::before           { content: '🍃'; }
+.fa-seedling::before       { content: '🌱'; }
+.fa-sun::before            { content: '☀'; }
+.fa-water::before          { content: '💧'; }
+.fa-road::before           { content: '🛣'; }
+.fa-tractor::before        { content: '🚜'; }
+.fa-wheat-awn::before      { content: '🌾'; }
+.fa-store::before          { content: '🏪'; }
+.fa-school::before         { content: '🏫'; }
+.fa-hospital::before       { content: '🏥'; }
+.fa-mosque::before         { content: '🕌'; }
+.fa-place-of-worship::before { content: '⛪'; }
+.fa-hands-helping::before  { content: '🤝'; }
+.fa-handshake::before      { content: '🤝'; }
+.fa-people-group::before   { content: '👥'; }
+.fa-lightbulb::before      { content: '💡'; }
+.fa-bullseye::before       { content: '🎯'; }
+.fa-award::before          { content: '🏆'; }
+.fa-trophy::before         { content: '🏆'; }
+.fa-medal::before          { content: '🏅'; }
+.fa-certificate::before    { content: '📜'; }
+.fa-stamp::before          { content: '📮'; }
+.fa-scroll::before         { content: '📜'; }
+.fa-gavel::before          { content: '⚖'; }
+.fa-balance-scale::before  { content: '⚖'; }
+
+/* Sosial Media */
+.fa-facebook::before       { content: 'f'; font-family: sans-serif; font-weight:700; }
+.fa-facebook-f::before     { content: 'f'; font-family: sans-serif; font-weight:700; }
+.fa-instagram::before      { content: '📷'; }
+.fa-youtube::before        { content: '▶'; }
+.fa-twitter::before        { content: '𝕏'; }
+.fa-whatsapp::before       { content: '💬'; }
+.fa-telegram::before       { content: '✈'; }
+.fa-tiktok::before         { content: '♪'; }
+
+/* Misc */
+.fa-print::before          { content: '🖨'; }
+.fa-share-alt::before      { content: '↗'; }
+.fa-link::before           { content: '🔗'; }
+.fa-code::before           { content: '</>'; font-size:.8em; }
+.fa-terminal::before       { content: '>_'; font-size:.8em; }
+.fa-bug::before            { content: '🐛'; }
+.fa-comment::before        { content: '💬'; }
+.fa-comments::before       { content: '💬'; }
+.fa-inbox::before          { content: '📥'; }
+.fa-paper-plane::before    { content: '✉'; }
+.fa-reply::before          { content: '↩'; }
+.fa-quote-left::before     { content: '"'; font-size:1.4em; line-height:.5; }
+.fa-question-circle::before { content: '?'; font-weight:700; }

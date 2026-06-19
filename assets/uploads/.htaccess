@@ -1,0 +1,5 @@
+# Blokir eksekusi PHP di folder upload
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>

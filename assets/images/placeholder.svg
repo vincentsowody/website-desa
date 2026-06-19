@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f1f5f9"/>
+  <rect x="340" y="160" width="120" height="90" rx="8" fill="#e2e8f0"/>
+  <circle cx="370" cy="185" r="18" fill="#cbd5e1"/>
+  <polygon points="340,250 400,195 440,225 480,180 520,250" fill="#cbd5e1"/>
+  <text x="400" y="295" font-family="'Plus Jakarta Sans',sans-serif" font-size="18"
+        fill="#94a3b8" text-anchor="middle" font-weight="600">Foto Belum Tersedia</text>
+  <text x="400" y="320" font-family="'Plus Jakarta Sans',sans-serif" font-size="13"
+        fill="#cbd5e1" text-anchor="middle">Upload gambar melalui panel admin</text>
+</svg>

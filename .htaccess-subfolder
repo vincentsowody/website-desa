@@ -1,0 +1,26 @@
+# Gunakan file ini jika website di subfolder (misal: domain.com/website-desa/)
+# Rename menjadi .htaccess dan ganti /website-desa/ sesuai nama folder Anda
+
+Options -Indexes
+ServerSignature Off
+RewriteEngine On
+RewriteRule ^includes/ - [F,L]
+RewriteRule ^database/ - [F,L]
+<FilesMatch "\.(env|sql|log|bak|git|sh|ini)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+php_value upload_max_filesize 5M
+php_value post_max_size 8M
+php_flag display_errors Off
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+AddDefaultCharset UTF-8
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript text/plain
+</IfModule>
+ErrorDocument 404 /website-desa/404.php
+ErrorDocument 403 /website-desa/404.php
